@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "6kw/yOz4NNvmlUptYxU9KqBzEHAMHt3UMnW+uOH+VUo=",
+  "Source": "ManagementPortalApi",
+  "BasePath": "_content/ManagementPortalApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

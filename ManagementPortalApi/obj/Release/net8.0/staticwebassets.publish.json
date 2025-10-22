@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "vmXKHlxDDpx33QTqkkjHHTRClssD9fy56m25NDIno3k=",
+  "Source": "ManagementPortalApi",
+  "BasePath": "_content/ManagementPortalApi",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

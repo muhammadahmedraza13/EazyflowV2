@@ -1,0 +1,121 @@
+label {
+    font-size: small;
+}
+
+input, .form-select {
+    font-size: 12px !important;
+}
+
+table tbody td {
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+table#role-master {
+    border: 1px solid #dee2e6;
+}
+
+table.dataTable > thead .sorting:before, table.dataTable > thead .sorting:after, table.dataTable > thead .sorting_asc:before, table.dataTable > thead .sorting_asc:after, table.dataTable > thead .sorting_desc:before, table.dataTable > thead .sorting_desc:after, table.dataTable > thead .sorting_asc_disabled:before, table.dataTable > thead .sorting_asc_disabled:after, table.dataTable > thead .sorting_desc_disabled:before, table.dataTable > thead .sorting_desc_disabled:after {
+    bottom: 0.7em;
+}
+.AuctionTBill {
+    max-width: 620px;
+    text-overflow: ellipsis;
+    white-space: break-spaces !important;
+}
+
+tr td{
+    padding:0px 10px !important;
+}
+
+table tbody td {
+    font-size: 12px !important;
+}
+
+tr th {
+    padding: 0px 10px !important;
+}
+
+table tbody th {
+    font-size: 12px !important;
+}
+h5.car-title
+ {
+    color: white;
+}
+.card-header {
+    background-color: #0b3e21 !important;
+}
+.table > :not(caption) > * > * {
+    border: 1px solid;
+}
+tbody, td, tfoot, th, thead, tr {
+    border-color: #000000;
+    border-style: solid;
+    border-width: 0;
+    border: 1px solid;
+}
+.table-responsive .table thead th {
+    border-bottom: 1px solid #000000;
+}
+.table-responsive .table
+ {
+    color: #283c50;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    border-color: #000000;
+    vertical-align: middle;
+    border-collapse: separate;
+}
+    .table-responsive .table tbody tr:last-child * {
+        border-bottom: 1px solid;
+    }
+.blue {
+    background: #0b3e21;
+    margin: 0px 1px !important;
+}
+.card {
+    margin-bottom: 24px;
+    border-radius: 0px;
+    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.1);
+}
+.card-header:first-child {
+    border-radius: 0px
+}
+.h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 {
+    margin-top: 0;
+    margin-bottom: 0rem;
+}
+.scrollInAuction {
+    max-height: 200px !important;
+    overflow: scroll;
+}
+.scrollInAuctionGraph {
+    max-height: 200px !important;
+    overflow: hidden;
+}
+.FixedInAuction {
+    max-height: 130px !important;
+    min-height: 130px !important;
+}
+.nxl-container .nxl-content .main-content
+ {
+    overflow-x: hidden;
+    padding: 5px 20px 5px;
+}
+.Cardheadingsize {
+    font-size: 15px !important;
+}
+
+.totaldebt {
+    font-size: 28px;
+    line-height: 34px;
+}
+.totaldebttext{
+    font-size: 25px;
+    text-align: center;
+}
+.card .card-header .card-title {
+    margin-bottom: 0;
+    color: #ffffff;
+}

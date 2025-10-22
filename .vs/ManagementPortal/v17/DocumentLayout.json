@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Ahmed\\EazyFlowV2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|d:\\ahmed\\eazyflowv2\\managementportalapp\\views\\login\\userlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|solutionrelative:managementportalapp\\views\\login\\userlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|d:\\ahmed\\eazyflowv2\\managementportalapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|solutionrelative:managementportalapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|d:\\ahmed\\eazyflowv2\\managementportalapp\\views\\login\\forgetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|solutionrelative:managementportalapp\\views\\login\\forgetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|d:\\ahmed\\eazyflowv2\\managementportalapp\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|solutionrelative:managementportalapp\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ManagementPortalApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ManagementPortalApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T12:57:37.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ForgetPassword.cshtml",
+              "DocumentMoniker": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\Views\\Login\\ForgetPassword.cshtml",
+              "RelativeDocumentMoniker": "ManagementPortalApp\\Views\\Login\\ForgetPassword.cshtml",
+              "ToolTip": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\Views\\Login\\ForgetPassword.cshtml",
+              "RelativeToolTip": "ManagementPortalApp\\Views\\Login\\ForgetPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T12:57:12.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserLogin.cshtml",
+              "DocumentMoniker": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\Views\\Login\\UserLogin.cshtml",
+              "RelativeDocumentMoniker": "ManagementPortalApp\\Views\\Login\\UserLogin.cshtml",
+              "ToolTip": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\Views\\Login\\UserLogin.cshtml",
+              "RelativeToolTip": "ManagementPortalApp\\Views\\Login\\UserLogin.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACsAAADmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T12:56:52.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "ManagementPortalApp\\Controllers\\DashboardController.cs",
+              "ToolTip": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "ManagementPortalApp\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T12:52:06.435Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "V/G/1DBWIFGllyPUDoSoGuxTsfyRed8W/zcZaG3xQ00=",
+  "Source": "ManagementPortalApi",
+  "BasePath": "_content/ManagementPortalApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
