@@ -4,11 +4,13 @@
     "Projects": [
       {
         "Path": "ManagementPortalApp\\ManagementPortalApp.csproj",
-        "Action": "Start"
+        "Action": "Start",
+        "DebugTarget": "https"
       },
       {
         "Path": "ManagementPortalApi\\ManagementPortalApi.csproj",
-        "Action": "Start"
+        "Action": "Start",
+        "DebugTarget": "https"
       }
     ]
   }

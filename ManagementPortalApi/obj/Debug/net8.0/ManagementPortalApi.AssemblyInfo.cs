@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ManagementPortalApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cab6448e42cfb2359bf84664a3859b4a529c5aff")]
 [assembly: System.Reflection.AssemblyProductAttribute("ManagementPortalApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ManagementPortalApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
