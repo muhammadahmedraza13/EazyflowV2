@@ -624,7 +624,7 @@ namespace ManagementPortalApi.Controllers
                 nv.Add("createdby-INT", action.createdby?.ToString());
                 nv.Add("ismove-BIT", action.ismove == true ? "1" : "0");
                 nv.Add("issave-BIT", action.issave == true ? "1" : "0");
-                nv.Add("workflowid-INT", action.Workflowcode.ToString());
+                nv.Add("workflowid-INT", action.workflowcode.ToString());
                 nv.Add("assignmenttype-VARCHAR", HttpUtility.HtmlEncode(action.assignmentType));
                 nv.Add("dynamicfunction-VARCHAR", action.nexttype == null ? "NULL" : HttpUtility.HtmlEncode(action.nexttype));
                 nv.Add("actiontype-VARCHAR", HttpUtility.HtmlEncode(action.actiontype));

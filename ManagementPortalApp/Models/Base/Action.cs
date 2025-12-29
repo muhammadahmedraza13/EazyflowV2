@@ -3,6 +3,7 @@
     public class Action
     {
         public int? id { get; set; }
+        public int workflowcode { get; set; }
         public string? actionname { get; set; }
         public int? workflowstepid { get; set; }
         public int? workflownextstepid { get; set; }

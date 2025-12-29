@@ -3,6 +3,22 @@
   "WorkspaceRootPath": "D:\\Ahmed\\EazyFlowV2\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|d:\\ahmed\\eazyflowv2\\managementportalapp\\views\\workflow\\workflowstepaction.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|solutionrelative:managementportalapp\\views\\workflow\\workflowstepaction.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|d:\\ahmed\\eazyflowv2\\managementportalapp\\models\\base\\action.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|solutionrelative:managementportalapp\\models\\base\\action.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A95BB5B-E2AB-4297-9227-62013A6488BF}|ManagementPortalApi\\ManagementPortalApi.csproj|d:\\ahmed\\eazyflowv2\\managementportalapi\\models\\workflow\\action.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A95BB5B-E2AB-4297-9227-62013A6488BF}|ManagementPortalApi\\ManagementPortalApi.csproj|solutionrelative:managementportalapi\\models\\workflow\\action.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A95BB5B-E2AB-4297-9227-62013A6488BF}|ManagementPortalApi\\ManagementPortalApi.csproj|d:\\ahmed\\eazyflowv2\\managementportalapi\\controllers\\workflowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A95BB5B-E2AB-4297-9227-62013A6488BF}|ManagementPortalApi\\ManagementPortalApi.csproj|solutionrelative:managementportalapi\\controllers\\workflowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|d:\\ahmed\\eazyflowv2\\managementportalapp\\models\\base\\workflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|solutionrelative:managementportalapp\\models\\base\\workflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,10 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|d:\\ahmed\\eazyflowv2\\managementportalapp\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{689BF209-13FD-47C4-9BD6-A0D895B2EA3A}|ManagementPortalApp\\ManagementPortalApp.csproj|solutionrelative:managementportalapp\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1A95BB5B-E2AB-4297-9227-62013A6488BF}|ManagementPortalApi\\ManagementPortalApi.csproj|d:\\ahmed\\eazyflowv2\\managementportalapi\\controllers\\workflowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1A95BB5B-E2AB-4297-9227-62013A6488BF}|ManagementPortalApi\\ManagementPortalApi.csproj|solutionrelative:managementportalapi\\controllers\\workflowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1A95BB5B-E2AB-4297-9227-62013A6488BF}|ManagementPortalApi\\ManagementPortalApi.csproj|d:\\ahmed\\eazyflowv2\\managementportalapi\\models\\workflow\\workflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -30,15 +42,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorkFlowStepAction.cshtml",
+              "DocumentMoniker": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\Views\\Workflow\\WorkFlowStepAction.cshtml",
+              "RelativeDocumentMoniker": "ManagementPortalApp\\Views\\Workflow\\WorkFlowStepAction.cshtml",
+              "ToolTip": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\Views\\Workflow\\WorkFlowStepAction.cshtml",
+              "RelativeToolTip": "ManagementPortalApp\\Views\\Workflow\\WorkFlowStepAction.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T07:54:40.264Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Action.cs",
+              "DocumentMoniker": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\Models\\Base\\Action.cs",
+              "RelativeDocumentMoniker": "ManagementPortalApp\\Models\\Base\\Action.cs",
+              "ToolTip": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\Models\\Base\\Action.cs",
+              "RelativeToolTip": "ManagementPortalApp\\Models\\Base\\Action.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T07:54:25.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Action.cs",
+              "DocumentMoniker": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApi\\Models\\Workflow\\Action.cs",
+              "RelativeDocumentMoniker": "ManagementPortalApi\\Models\\Workflow\\Action.cs",
+              "ToolTip": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApi\\Models\\Workflow\\Action.cs",
+              "RelativeToolTip": "ManagementPortalApi\\Models\\Workflow\\Action.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T07:53:37.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Workflow.js",
               "DocumentMoniker": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\wwwroot\\Public\\js\\custom-js\\Workflow\\Workflow.js",
               "RelativeDocumentMoniker": "ManagementPortalApp\\wwwroot\\Public\\js\\custom-js\\Workflow\\Workflow.js",
@@ -50,7 +97,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "Workflow.cs",
               "DocumentMoniker": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\Models\\Base\\Workflow.cs",
               "RelativeDocumentMoniker": "ManagementPortalApp\\Models\\Base\\Workflow.cs",
@@ -63,7 +110,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "BaseController.cs",
               "DocumentMoniker": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApp\\Controllers\\BaseController.cs",
               "RelativeDocumentMoniker": "ManagementPortalApp\\Controllers\\BaseController.cs",
@@ -81,13 +128,14 @@
               "RelativeDocumentMoniker": "ManagementPortalApi\\Controllers\\WorkflowController.cs",
               "ToolTip": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApi\\Controllers\\WorkflowController.cs",
               "RelativeToolTip": "ManagementPortalApi\\Controllers\\WorkflowController.cs",
-              "ViewState": "AgIAALQAAAAAAAAAAAAgwMgAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAFoCAAAAAAAAAAArwGQCAABVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-24T09:44:19.598Z"
+              "WhenOpened": "2025-12-24T09:44:19.598Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "Workflow.cs",
               "DocumentMoniker": "D:\\Ahmed\\EazyFlowV2\\ManagementPortalApi\\Models\\Workflow\\Workflow.cs",
               "RelativeDocumentMoniker": "ManagementPortalApi\\Models\\Workflow\\Workflow.cs",
