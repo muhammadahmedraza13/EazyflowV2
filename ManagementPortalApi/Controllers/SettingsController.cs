@@ -144,7 +144,7 @@ namespace ManagementPortalApi.Controllers
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
                 nv.Add("RoleID-INT", role.RoleID);
-                nv.Add("RoleName-VARCHAR", HttpUtility.HtmlEncode(role.RoleName));
+                nv.Add("RoleName-VARCHAR", InputSanitizer.Sanitize(role.RoleName));
                 nv.Add("IsActive-BIT", role.IsActive == null ? "0" : "1");
                 nv.Add("UserID-INT", role.UserID);
                 Result = _DAL.InsertData("sp_update_role", nv, _DAL.CSManagementPortalDatabase);
@@ -186,7 +186,7 @@ namespace ManagementPortalApi.Controllers
             {
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
-                nv.Add("RoleName-VARCHAR", HttpUtility.HtmlEncode(role.RoleName));
+                nv.Add("RoleName-VARCHAR", InputSanitizer.Sanitize(role.RoleName));
                 nv.Add("IsActive-BIT", role.IsActive == null ? "0" : "1");
                 nv.Add("UserID-INT", role.UserID);
                 Result = _DAL.InsertData("sp_insert_role", nv, _DAL.CSManagementPortalDatabase);
@@ -353,19 +353,19 @@ namespace ManagementPortalApi.Controllers
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
                 nv.Add("UserID-INT", user.UserID);
-                nv.Add("UserName-VARCHAR", HttpUtility.HtmlEncode(user.UserName));
-                nv.Add("UserEmail-VARCHAR", HttpUtility.HtmlEncode(user.UserEmail));
+                nv.Add("UserName-VARCHAR", InputSanitizer.Sanitize(user.UserName));
+                nv.Add("UserEmail-VARCHAR", InputSanitizer.Sanitize(user.UserEmail));
                 nv.Add("RoleID-INT", user.RoleID);
                 nv.Add("DefaultFormID-INT", user.FormID);
                 nv.Add("UserTypeID-INT", user.UserTypeID);
-                nv.Add("MobileNumber-VARCHAR", HttpUtility.HtmlEncode(user.MobileNumber));
+                nv.Add("MobileNumber-VARCHAR", InputSanitizer.Sanitize(user.MobileNumber));
                 nv.Add("IsActive-BIT", user.IsActive == null ? "0" : "1");
                 nv.Add("EditUserID-INT", user.EditUserID);
                 nv.Add("IsAdUser-BIT", user.IsAdUser == null ? "0" : "1");
-                nv.Add("Designation-VARCHAR", user.Designation == null ? "NULL" : HttpUtility.HtmlEncode(user.Designation));
-                nv.Add("Department-VARCHAR", user.Department == null ? "NULL" : HttpUtility.HtmlEncode(user.Department));
-                nv.Add("DomainName-VARCHAR", user.DomainName == null ? "NULL" : HttpUtility.HtmlEncode(user.DomainName));
-                nv.Add("LoginName-VARCHAR", HttpUtility.HtmlEncode(user.LoginName));
+                nv.Add("Designation-VARCHAR", user.Designation == null ? "NULL" : InputSanitizer.Sanitize(user.Designation));
+                nv.Add("Department-VARCHAR", user.Department == null ? "NULL" : InputSanitizer.Sanitize(user.Department));
+                nv.Add("DomainName-VARCHAR", user.DomainName == null ? "NULL" : InputSanitizer.Sanitize(user.DomainName));
+                nv.Add("LoginName-VARCHAR", InputSanitizer.Sanitize(user.LoginName));
                 Result = _DAL.InsertData("sp_update_user", nv, _DAL.CSManagementPortalDatabase);
                 nv = null;
 
@@ -421,20 +421,20 @@ namespace ManagementPortalApi.Controllers
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
                 nv.Add("UserID-INT", (user.UserID == null ? "NULL" : user.UserID));
-                nv.Add("UserName-VARCHAR", HttpUtility.HtmlEncode(user.UserName));
-                nv.Add("UserEmail-VARCHAR", (user.UserEmail == null ? "NULL" : HttpUtility.HtmlEncode(user.UserEmail)));
+                nv.Add("UserName-VARCHAR", InputSanitizer.Sanitize(user.UserName));
+                nv.Add("UserEmail-VARCHAR", (user.UserEmail == null ? "NULL" : InputSanitizer.Sanitize(user.UserEmail)));
                 nv.Add("UserPassword-VARCHAR", encrypted_password);
                 nv.Add("RoleID-INT", user.RoleID);
                 nv.Add("DefaultFormID-INT", user.FormID);
                 nv.Add("UserTypeID-INT", user.UserTypeID);
-                nv.Add("MobileNumber-VARCHAR", HttpUtility.HtmlEncode(user.MobileNumber));
+                nv.Add("MobileNumber-VARCHAR", InputSanitizer.Sanitize(user.MobileNumber));
                 nv.Add("IsActive-INT", user.IsActive == null ? "0" : "1");
                 nv.Add("CreateUserID-INT", user.EditUserID);
                 nv.Add("IsAdUser-BIT", user.IsAdUser == null ? "0" : "1");
-                nv.Add("Designation-VARCHAR", user.Designation == null ? "NULL" : HttpUtility.HtmlEncode(user.Designation));
-                nv.Add("Department-VARCHAR", user.Department == null ? "NULL" : HttpUtility.HtmlEncode(user.Department));
-                nv.Add("DomainName-VARCHAR", user.DomainName == null ? "NULL" : HttpUtility.HtmlEncode(user.DomainName));
-                nv.Add("LoginName-VARCHAR", HttpUtility.HtmlEncode(user.LoginName));
+                nv.Add("Designation-VARCHAR", user.Designation == null ? "NULL" : InputSanitizer.Sanitize(user.Designation));
+                nv.Add("Department-VARCHAR", user.Department == null ? "NULL" : InputSanitizer.Sanitize(user.Department));
+                nv.Add("DomainName-VARCHAR", user.DomainName == null ? "NULL" : InputSanitizer.Sanitize(user.DomainName));
+                nv.Add("LoginName-VARCHAR", InputSanitizer.Sanitize(user.LoginName));
                 dt = _DAL.GetData("sp_insert_user", nv, _DAL.CSManagementPortalDatabase);
                 nv = null;
 
@@ -787,11 +787,11 @@ namespace ManagementPortalApi.Controllers
             {
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
-                nv.Add("Smtp-VARCHAR", HttpUtility.HtmlEncode(smtpSetting.Smtp));
-                nv.Add("SenderEmailID-VARCHAR", HttpUtility.HtmlEncode(smtpSetting.SenderEmailID));
+                nv.Add("Smtp-VARCHAR", InputSanitizer.Sanitize(smtpSetting.Smtp));
+                nv.Add("SenderEmailID-VARCHAR", InputSanitizer.Sanitize(smtpSetting.SenderEmailID));
                 nv.Add("SmtpPassword-VARCHAR", smtpSetting.SmtpPassword);
-                nv.Add("SmtpPort-VARCHAR", HttpUtility.HtmlEncode(smtpSetting.SmtpPort));
-                nv.Add("DisplayName-VARCHAR", HttpUtility.HtmlEncode(smtpSetting.DisplayName));
+                nv.Add("SmtpPort-VARCHAR", InputSanitizer.Sanitize(smtpSetting.SmtpPort));
+                nv.Add("DisplayName-VARCHAR", InputSanitizer.Sanitize(smtpSetting.DisplayName));
                 nv.Add("EnableSSL-BIT", smtpSetting.EnableSSL.ToString());
 
                 Result = _DAL.InsertData("sp_insert_smtpsetting", nv, _DAL.CSManagementPortalDatabase);
@@ -857,9 +857,9 @@ namespace ManagementPortalApi.Controllers
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
                 nv.Add("UserID-INT", UserProfile.UserID);
-                nv.Add("UserName-VARCHAR", HttpUtility.HtmlEncode(UserProfile.UserName));
+                nv.Add("UserName-VARCHAR", InputSanitizer.Sanitize(UserProfile.UserName));
                 nv.Add("DefaultFormID-INT", UserProfile.FormID);
-                nv.Add("UserImage-VARCHAR", UserProfile.ImageFile == null ? "NULL" : HttpUtility.HtmlEncode(UserProfile.ImageFile));
+                nv.Add("UserImage-VARCHAR", UserProfile.ImageFile == null ? "NULL" : InputSanitizer.Sanitize(UserProfile.ImageFile));
                 Result = _DAL.InsertData("sp_update_profile", nv, _DAL.CSManagementPortalDatabase);
                 nv = null;
 
@@ -929,8 +929,8 @@ namespace ManagementPortalApi.Controllers
             {
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
-                nv.Add("organizationcode-VARCHAR", HttpUtility.HtmlEncode(chart.organizationname));
-                nv.Add("organizationname-VARCHAR", HttpUtility.HtmlEncode(chart.organizationname));
+                nv.Add("organizationcode-VARCHAR", InputSanitizer.Sanitize(chart.organizationname));
+                nv.Add("organizationname-VARCHAR", InputSanitizer.Sanitize(chart.organizationname));
                 nv.Add("isactive-BIT", chart.isactive == true ? "1" : "0");
                 nv.Add("employeeids-VARCHAR", string.Join(",", chart.employeeid));
                 nv.Add("managerid-INT", chart.managerid.ToString());

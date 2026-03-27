@@ -5,40 +5,47 @@ using Microsoft.AspNetCore.Mvc.Filters;
 
 namespace ManagementPortalApi.RateLimiting
 {
-    public class RateLimitMiddleware: ActionFilterAttribute
+    public class RateLimitMiddleware : ActionFilterAttribute
     {
         private readonly int _limit; // In Numbers
 
         private readonly TimeSpan _period; // In Minutes
 
-        private readonly ConcurrentDictionary<string, Queue<DateTime>> _clients = new ConcurrentDictionary<string, Queue<DateTime>>();
+        private static readonly ConcurrentDictionary<string, RateLimitState> _clients
+            = new ConcurrentDictionary<string, RateLimitState>();
 
-        public RateLimitMiddleware(int Limit, int Period)
+        public RateLimitMiddleware(int limit, int periodMinutes)
         {
-            _limit = Limit;
-            _period = TimeSpan.FromMinutes(Period);
+            _limit = limit;
+            _period = TimeSpan.FromMinutes(periodMinutes);
         }
 
         public override void OnActionExecuting(ActionExecutingContext context)
         {
-            var path = context.HttpContext.Request.Path;
+            var ip = context.HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
+            var path = context.HttpContext.Request.Path.ToString();
 
-            var ipAddress = context.HttpContext.Connection.RemoteIpAddress?.ToString();
+            var key = $"{ip}:{path}";
+            var now = DateTime.UtcNow;
 
-            string clientKey = $"{ipAddress}:{path}";
-            
-            var now = DateTime.Now;
-
-            var client = _clients.GetOrAdd(clientKey, _ => new Queue<DateTime>());
-
-            lock (client)
-            {
-                while (client.Count > 0 && now - client.Peek() > _period)
+            var state = _clients.GetOrAdd(key, _ =>
+                new RateLimitState
                 {
-                    client.Dequeue();
+                    Count = 0,
+                    WindowStart = now
+                });
+
+            lock (state)
+            {
+                // Reset window
+                if (now - state.WindowStart >= _period)
+                {
+                    state.WindowStart = now;
+                    state.Count = 0;
                 }
 
-                if (client.Count >= _limit)
+                // Enforce limit (atomic)
+                if (state.Count >= _limit)
                 {
                     context.Result = new ObjectResult("Too Many Requests")
                     {
@@ -47,9 +54,15 @@ namespace ManagementPortalApi.RateLimiting
                     return;
                 }
 
-                client.Enqueue(now);
+                state.Count++;
             }
         }
-      
+
+    }
+
+    public sealed class RateLimitState
+    {
+        public int Count;
+        public DateTime WindowStart;
     }
 }

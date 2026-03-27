@@ -142,14 +142,14 @@ namespace ManagementPortalApi.Controllers
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
                 nv.Add("id-INT", workflow.id.ToString());
-                nv.Add("workflowname-VARCHAR", HttpUtility.HtmlEncode(workflow.workflowname));
+                nv.Add("workflowname-VARCHAR", InputSanitizer.Sanitize(workflow.workflowname));
                 nv.Add("isactive-BIT", workflow.isactive == true ? "1" : "0");
                 nv.Add("editby-INT", workflow.editdby);
-                nv.Add("workflowcode-VARCHAR", HttpUtility.HtmlEncode(workflow.workflowcode));
-                nv.Add("mainformurl-VARCHAR", HttpUtility.HtmlEncode(workflow.formpageurl));
-                nv.Add("viewpageurl-VARCHAR", HttpUtility.HtmlEncode(workflow.viewpageurl));
-                nv.Add("mytaskpageurl-VARCHAR", HttpUtility.HtmlEncode(workflow.taskpageurl));
-                nv.Add("myrequestpageurl-VARCHAR", HttpUtility.HtmlEncode(workflow.requestpageurl));
+                nv.Add("workflowcode-VARCHAR", InputSanitizer.Sanitize(workflow.workflowcode));
+                nv.Add("mainformurl-VARCHAR", InputSanitizer.Sanitize(workflow.formpageurl));
+                nv.Add("viewpageurl-VARCHAR", InputSanitizer.Sanitize(workflow.viewpageurl));
+                nv.Add("mytaskpageurl-VARCHAR", InputSanitizer.Sanitize(workflow.taskpageurl));
+                nv.Add("myrequestpageurl-VARCHAR", InputSanitizer.Sanitize(workflow.requestpageurl));
 
                 Result = _DAL.InsertData("sp_update_workflow", nv, _DAL.CSManagementPortalDatabase);
                 nv = null;
@@ -190,7 +190,7 @@ namespace ManagementPortalApi.Controllers
             {
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
-                nv.Add("workflowname-VARCHAR", HttpUtility.HtmlEncode(workflow.workflowname));
+                nv.Add("workflowname-VARCHAR", InputSanitizer.Sanitize(workflow.workflowname));
                 nv.Add("isactive-BIT", workflow.isactive == true ? "1" : "0");
                 nv.Add("createdby-INT", workflow.createdby);
                 nv.Add("workflowcode-VARCHAR", workflow.workflowcode.ToString());
@@ -307,7 +307,7 @@ namespace ManagementPortalApi.Controllers
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
                 nv.Add("workflowid-INT", step.workflowid?.ToString());
-                nv.Add("workflowstep-VARCHAR", HttpUtility.HtmlEncode(step.workflowstep));
+                nv.Add("workflowstep-VARCHAR", InputSanitizer.Sanitize(step.workflowstep));
                 nv.Add("RoleID-INT", step.RoleID == null ? "NULL" : step.RoleID.ToString());
                 nv.Add("sla-INT", step.sla?.ToString());
                 nv.Add("sortid-INT", step.sortid?.ToString());
@@ -355,7 +355,7 @@ namespace ManagementPortalApi.Controllers
                 nv.Clear();
                 nv.Add("ID-INT", step.id?.ToString());
                 nv.Add("workflowid-INT", step.workflowid?.ToString());
-                nv.Add("workflowstep-VARCHAR", HttpUtility.HtmlEncode(step.workflowstep));
+                nv.Add("workflowstep-VARCHAR", InputSanitizer.Sanitize(step.workflowstep));
                 nv.Add("RoleID-INT", step.RoleID == null ? "NULL" : step.RoleID.ToString());
                 nv.Add("sla-INT", step.sla?.ToString());
                 nv.Add("sortid-INT", step.sortid?.ToString());
@@ -617,7 +617,7 @@ namespace ManagementPortalApi.Controllers
             {
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
-                nv.Add("actionname-VARCHAR", HttpUtility.HtmlEncode(action.actionname));
+                nv.Add("actionname-VARCHAR", InputSanitizer.Sanitize(action.actionname));
                 nv.Add("stepid-INT", action.workflowstepid?.ToString());
                 nv.Add("nextstepid-INT", action.workflownextstepid?.ToString());
                 nv.Add("isactive-BIT", action.isactive == true ? "1" : "0");
@@ -625,9 +625,9 @@ namespace ManagementPortalApi.Controllers
                 nv.Add("ismove-BIT", action.ismove == true ? "1" : "0");
                 nv.Add("issave-BIT", action.issave == true ? "1" : "0");
                 nv.Add("workflowid-INT", action.workflowcode.ToString());
-                nv.Add("assignmenttype-VARCHAR", HttpUtility.HtmlEncode(action.assignmentType));
-                nv.Add("dynamicfunction-VARCHAR", action.nexttype == null ? "NULL" : HttpUtility.HtmlEncode(action.nexttype));
-                nv.Add("actiontype-VARCHAR", HttpUtility.HtmlEncode(action.actiontype));
+                nv.Add("assignmenttype-VARCHAR", InputSanitizer.Sanitize(action.assignmentType));
+                nv.Add("dynamicfunction-VARCHAR", action.nexttype == null ? "NULL" : InputSanitizer.Sanitize(action.nexttype));
+                nv.Add("actiontype-VARCHAR", InputSanitizer.Sanitize(action.actiontype));
 
                 Result = _DAL.InsertData("sp_insert_workflowstepaction", nv, _DAL.CSManagementPortalDatabase);
                 nv = null;
@@ -668,7 +668,7 @@ namespace ManagementPortalApi.Controllers
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
                 nv.Add("ID-INT", action.id?.ToString());
-                nv.Add("actionname-VARCHAR", HttpUtility.HtmlEncode(action.actionname));
+                nv.Add("actionname-VARCHAR", InputSanitizer.Sanitize(action.actionname));
                 nv.Add("stepid-INT", action.workflowstepid?.ToString());
                 nv.Add("nextstepid-INT", action.workflownextstepid?.ToString());
                 nv.Add("isactive-BIT", action.isactive == true ? "1" : "0");
@@ -676,9 +676,9 @@ namespace ManagementPortalApi.Controllers
                 nv.Add("ismove-BIT", action.isactive == true ? "1" : "0");
                 nv.Add("issave-BIT", action.isactive == true ? "1" : "0");
                 nv.Add("workflowid-INT", action.Workflowcode.ToString());
-                nv.Add("assignmenttype-VARCHAR", HttpUtility.HtmlEncode(action.assignmentType));
-                nv.Add("dynamicfunction-VARCHAR", action.nexttype == null ? "NULL" : HttpUtility.HtmlEncode(action.nexttype));
-                nv.Add("actiontype-VARCHAR", HttpUtility.HtmlEncode(action.actiontype));
+                nv.Add("assignmenttype-VARCHAR", InputSanitizer.Sanitize(action.assignmentType));
+                nv.Add("dynamicfunction-VARCHAR", action.nexttype == null ? "NULL" : InputSanitizer.Sanitize(action.nexttype));
+                nv.Add("actiontype-VARCHAR", InputSanitizer.Sanitize(action.actiontype));
                 Result = _DAL.InsertData("sp_update_workflowstepaction", nv, _DAL.CSManagementPortalDatabase);
                 nv = null;
 
@@ -909,7 +909,7 @@ namespace ManagementPortalApi.Controllers
             {
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
-                nv.Add("wfcode-VARCHAR", HttpUtility.HtmlEncode(wfcode));
+                nv.Add("wfcode-VARCHAR", InputSanitizer.Sanitize(wfcode));
                 nv.Add("instanceid-INT", instanceid.ToString());
                 nv.Add("formname-VARCHAR", formName.ToString());
 
@@ -944,7 +944,7 @@ namespace ManagementPortalApi.Controllers
             {
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
-                nv.Add("wfcode-VARCHAR", HttpUtility.HtmlEncode(wfcode));
+                nv.Add("wfcode-VARCHAR", InputSanitizer.Sanitize(wfcode));
                 nv.Add("instanceid-INT", instanceid.ToString());
 
                 dt = _DAL.GetData("sp_select_actions", nv, _DAL.CSManagementPortalDatabase);
@@ -1010,10 +1010,10 @@ namespace ManagementPortalApi.Controllers
                 nv.Clear();
                 nv.Add("instanceid-INT", step.instanceid?.ToString());
                 nv.Add("actionid-INT", step.actionid?.ToString());
-                nv.Add("dynamicfunction-VARCHAR", step.dynamicfunction == null ? "NULL" : HttpUtility.HtmlEncode(step.dynamicfunction));
-                nv.Add("assignmenttype-VARCHAR", step.assignmenttype == null ? "NULL" : HttpUtility.HtmlEncode(step.assignmenttype));
+                nv.Add("dynamicfunction-VARCHAR", step.dynamicfunction == null ? "NULL" : InputSanitizer.Sanitize(step.dynamicfunction));
+                nv.Add("assignmenttype-VARCHAR", step.assignmenttype == null ? "NULL" : InputSanitizer.Sanitize(step.assignmenttype));
                 nv.Add("userid-INT", step.userid?.ToString());
-                nv.Add("comment-VARCHAR", step.comment == null ? "NULL" : HttpUtility.HtmlEncode(step.comment));
+                nv.Add("comment-VARCHAR", step.comment == null ? "NULL" : InputSanitizer.Sanitize(step.comment));
 
                 Result = _DAL.InsertData("sp_workflowmovetonext", nv, _DAL.CSManagementPortalDatabase);
                 nv = null;
@@ -1053,7 +1053,7 @@ namespace ManagementPortalApi.Controllers
             {
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
-                nv.Add("wfcode-VARCHAR", HttpUtility.HtmlEncode(wfcode));
+                nv.Add("wfcode-VARCHAR", InputSanitizer.Sanitize(wfcode));
                 nv.Add("userid-INT", userid.ToString());
                 dt = _DAL.GetData("sp_select_myrequest", nv, _DAL.CSManagementPortalDatabase);
 
@@ -1083,7 +1083,7 @@ namespace ManagementPortalApi.Controllers
             {
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
-                nv.Add("wfcode-VARCHAR", HttpUtility.HtmlEncode(wfcode));
+                nv.Add("wfcode-VARCHAR", InputSanitizer.Sanitize(wfcode));
                 nv.Add("roleid-INT", roleid.ToString());
                 nv.Add("userid-INT", userid.ToString());
                 dt = _DAL.GetData("sp_select_mytask", nv, _DAL.CSManagementPortalDatabase);
@@ -1115,7 +1115,7 @@ namespace ManagementPortalApi.Controllers
             {
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
-                nv.Add("wfcode-VARCHAR", HttpUtility.HtmlEncode(wfcode));
+                nv.Add("wfcode-VARCHAR", InputSanitizer.Sanitize(wfcode));
                 nv.Add("userid-INT", userid.ToString());
                 dt = _DAL.GetData("sp_select_myapproval", nv, _DAL.CSManagementPortalDatabase);
 

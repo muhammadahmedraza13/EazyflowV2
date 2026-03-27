@@ -75,13 +75,13 @@ namespace ManagementPortalApi.Controllers
             {
                 NameValueCollection? nv = new NameValueCollection();
                 nv.Clear();
-                nv.Add("workflow-VARCHAR", HttpUtility.HtmlEncode(budget.workflow));
+                nv.Add("workflow-VARCHAR", InputSanitizer.Sanitize(budget.workflow));
                 nv.Add("instanceid-INT", budget.instanceid == null ? "0" : budget.instanceid.ToString());
-                nv.Add("dept-VARCHAR", HttpUtility.HtmlEncode(budget.Department));
-                nv.Add("purpose-VARCHAR", HttpUtility.HtmlEncode(budget.Purpose));
+                nv.Add("dept-VARCHAR", InputSanitizer.Sanitize(budget.Department));
+                nv.Add("purpose-VARCHAR", InputSanitizer.Sanitize(budget.Purpose));
                 nv.Add("estimatedamount-INT", budget.EstimatedAmount.ToString());
                 nv.Add("requiredby-DATETIME ", budget.RequiredBy.ToString());
-                nv.Add("priority-VARCHAR", HttpUtility.HtmlEncode(budget.Priority));
+                nv.Add("priority-VARCHAR", InputSanitizer.Sanitize(budget.Priority));
                 nv.Add("createdby-INT", budget.userid.ToString());
 
 
